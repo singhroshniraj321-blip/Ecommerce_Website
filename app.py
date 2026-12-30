@@ -45,7 +45,8 @@ if page == "shop":
     if sort_by != "Sort: Default (ID)" and len(items) > 1:
         logic.quick_sort(items, 0, len(items) - 1)
         if sort_by == "Price: High to Low": pass
-    cards = items + ["ADD"]
+    cards = items
+    if st.session_state.is_admin: cards= items + ["ADD"]
     for i in range(len(cards)):
         if i % 4 == 0: row = st.columns(4)
         with row[i % 4]:

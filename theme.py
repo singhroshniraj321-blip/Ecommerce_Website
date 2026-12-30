@@ -1,4 +1,4 @@
-ICONS = {"Audio": "🎧", "Wearable": "⌚", "Tech": "⌨️", "Fashion": "👕", "Lifestyle": "💡"}                 
+ICONS = {"Audio": "🎧", "Wearable": "⌚", "Tech": "⌨️", "Fashion": "👕", "Lifestyle": "💡"}
 
 def load_css():
     return """
